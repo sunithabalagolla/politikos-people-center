@@ -1,0 +1,105 @@
+# ============================================
+# Root .gitignore for MERN Authentication Project
+# ============================================
+
+# ============================================
+# SENSITIVE FILES - NEVER COMMIT THESE!
+# ============================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+
+# ============================================
+# Dependencies
+# ============================================
+node_modules/
+*/node_modules/
+server/node_modules/
+client/node_modules/
+admin-dashboard/node_modules/
+
+# ============================================
+# Build Output
+# ============================================
+dist/
+build/
+*/dist/
+*/build/
+.next/
+out/
+
+# ============================================
+# Logs
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# ============================================
+# OS Files
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================
+# IDE / Editor
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# Testing
+# ============================================
+coverage/
+.nyc_output/
+*.lcov
+.jest/
+
+# ============================================
+# Temporary Files
+# ============================================
+*.tmp
+*.temp
+.cache/
+.parcel-cache/
+.eslintcache
+
+# ============================================
+# Package Manager
+# ============================================
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.pnpm-store/
+
+# ============================================
+# TypeScript
+# ============================================
+*.tsbuildinfo
+
+# ============================================
+# Optional: Keep package-lock.json if you want
+# (Uncomment the line below to track it)
+# ============================================
+# !package-lock.json
